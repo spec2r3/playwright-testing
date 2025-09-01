@@ -1,0 +1,13 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# .env file with sensitive data
+.env
+
+# Ignore test results folder
+test-results/
